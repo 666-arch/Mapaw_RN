@@ -7,13 +7,23 @@
     "ios": "react-native run-ios",
     "lint": "eslint .",
     "start": "react-native start",
-    "test": "jest"
+    "test": "jest",
+    "pods": "cd ios && pod install && cd ..",
+    "postinstall": "pnpm pods"
   },
   "dependencies": {
-    "react": "19.2.0",
-    "react-native": "0.83.1",
+    "@react-native-async-storage/async-storage": "^2.2.0",
     "@react-native/new-app-screen": "0.83.1",
-    "react-native-safe-area-context": "^5.5.2"
+    "@react-navigation/bottom-tabs": "^7.12.0",
+    "@react-navigation/native": "^7.1.28",
+    "@react-navigation/stack": "^7.7.1",
+    "axios": "^1.13.4",
+    "react": "19.2.0",
+    "react-hook-form": "^7.71.1",
+    "react-native": "0.83.1",
+    "react-native-gesture-handler": "^2.30.0",
+    "react-native-safe-area-context": "^5.6.2",
+    "react-native-screens": "^4.23.0"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
